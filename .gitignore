@@ -1,0 +1,13 @@
+# n8n veri klasörü
+n8n_data/
+
+# Yedek dosyalar
+*.tar.gz
+*.zip
+
+# Log dosyaları
+*.log
+
+# Geçici dosyalar
+.DS_Store
+Thumbs.db
